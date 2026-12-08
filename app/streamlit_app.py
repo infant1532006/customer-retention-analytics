@@ -2,8 +2,7 @@
 import sys
 from pathlib import Path
 from textwrap import dedent
-import streamlit as st
-from app.components.sidebar import render_sidebar
+
 # --------------------------------------------------
 # 1. PROJECT PATH CONFIGURATION
 # --------------------------------------------------
@@ -13,10 +12,18 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
+# --------------------------------------------------
+# 2. IMPORTS
+# --------------------------------------------------
+
+import streamlit as st
+
+from app.components.sidebar import render_sidebar
 
 from src.data.preprocessing import load_and_validate_data
 from src.features.feature_engineering import create_customer_features
 from src.metrics.retention_metrics import calculate_all_retention_metrics
+
 
 
 # --------------------------------------------------
