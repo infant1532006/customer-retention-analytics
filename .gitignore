@@ -17,5 +17,3 @@ env/
 .env
 .streamlit/secrets.toml
 
-# Processed datasets
-data/processed/*.csv
