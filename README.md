@@ -6,6 +6,18 @@
 
 ---
 
+## 🚀 Live Demo
+
+Explore the deployed Customer Retention Analytics Dashboard:
+
+🔗 **[Open Live Dashboard](https://customer-retention-analytics-report.streamlit.app/)**
+
+The application includes:
+- Engagement Overview
+- Product Utilization Analysis
+- Customer Risk Analysis
+- Retention Strength Analysis
+
 ## 📌 Project Overview
 
 Customer retention is one of the major challenges in the banking industry. Understanding customer behaviour, engagement, product utilization, and churn patterns helps financial institutions make better business decisions and develop effective retention strategies.
