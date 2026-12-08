@@ -1,0 +1,12 @@
+[server]
+runOnSave = true
+fileWatcherType = "auto"
+
+[theme]
+base = "dark"
+primaryColor = "#8B5CF6"
+backgroundColor = "#11121B"
+secondaryBackgroundColor = "#1C1D2B"
+textColor = "#F5F5FA"
+font = "sans serif"
+
