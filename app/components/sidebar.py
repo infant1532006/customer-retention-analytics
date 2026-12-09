@@ -171,7 +171,7 @@ def render_sidebar():
         st.page_link(
             "pages/03_Customer_Risk_Analysis.py",
             label="Customer Risk Analysis",
-            icon="🛡️"
+            icon="⚠️"
         )
 
         st.page_link(
